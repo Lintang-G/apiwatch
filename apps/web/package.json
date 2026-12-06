@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "test": "echo \"test passed api/web \"",
+    "test": "echo \"test passed apps/web \"",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
